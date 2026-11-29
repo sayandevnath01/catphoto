@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>css flexbox photo gallery</h1>
+        <button id="openLoginBtn" class="login-btn">Login</button>
+    </header>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span id="closeModalBtn" class="close-btn">&times;</span>
+            <h2>Member Login</h2>
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="username">Username or Email</label>
+                    <input type="text" id="username" placeholder="Enter your username" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+                <p id="message" class="message"></p>
+                <button type="submit" class="submit-btn">Sign In</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Login er age ei hint dekhabe -->
+    <p id="loginHint" class="login-hint">Please login to view the photos.</p>
+
+    <div class="gallery">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/1.jpg" alt="Gallery Image 1">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/2.jpg" alt="Gallery Image 2">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/3.jpg" alt="Gallery Image 3">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/4.jpg" alt="Gallery Image 4">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/5.jpg" alt="Gallery Image 5">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/6.jpg" alt="Gallery Image 6">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/7.jpg" alt="Gallery Image 7">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/8.jpg" alt="Gallery Image 8">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/9.jpg" alt="Gallery Image 9">
+        <img src="https://cataas.com/cat?width=350&height=300&n=10" alt="Cat Photo 10" loading="lazy">
+        <img src="https://cataas.com/cat?width=350&height=300&n=11" alt="Cat Photo 11" loading="lazy">
+        <img src="https://cataas.com/cat?width=350&height=300&n=12" alt="Cat Photo 12" loading="lazy">
+        <img src="https://cataas.com/cat?width=350&height=300&n=13" alt="Cat Photo 13" loading="lazy">
+        <img src="https://cataas.com/cat?width=350&height=300&n=14" alt="Cat Photo 14" loading="lazy">
+        <img src="https://cataas.com/cat?width=350&height=300&n=15" alt="Cat Photo 15" loading="lazy">
+        <img src="https://cataas.com/cat?width=350&height=300&n=16" alt="Cat Photo 16" loading="lazy">
+        <img src="https://cataas.com/cat?width=350&height=300&n=17" alt="Cat Photo 17" loading="lazy">
+        <img src="https://cataas.com/cat?width=350&height=300&n=18" alt="Cat Photo 18" loading="lazy">
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
